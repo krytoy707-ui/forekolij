@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Weather Dashboard</title>
+<link rel="stylesheet" href="./styles/headerstyle.css">
+</head>
+
+<body>
+
+<div class="container">
+
+<!-- Sidebar
+<div class="sidebar">
+    <div class="logo">☰</div>
+    <ul>
+        <li>🏠</li>
+        <li>📍</li>
+        <li>📅</li>
+        <li>🔔</li>
+        <li>⚙️</li>
+    </ul>
+</div> -->
+
+<!-- Main -->
+<div class="main">
+
+<header>
+                <div>
+                </div>
+                <div class="options-container">
+                    <div class="search-container">
+                        <!-- SVG іконка пошуку -->
+                        <svg class="search-icon" fill="none" viewBox="0 0 24 24" stroke-width="2">
+                            <circle cx="11" cy="11" r="7"></circle>
+                            <line x1="16.65" y1="16.65" x2="21" y2="21"></line>
+                        </svg>
+
+                        <input 
+                            type="text" 
+                            class="search-input" 
+                            placeholder="Search your location"
+                            id="search-input"
+                            
+                        >
+                    </div>
+                        <button class="search-btn" onclick="sendRequest()">
+                            🔍
+                        </button>
+                    
+                </div> 
+            </header>
+
+<div class="grid">
+
+<!-- Weather Card -->
+<div class="card weather">
+    <div>
+        <p id="main-city"></p>
+        <h2 id="date"></h2>
+    </div>
+
+    <div class="temp">
+        <h1 id="main-temp"></h1>
+        <p id="main-description"></p>
+    </div>
+</div>
+
+<!-- Highlight -->
+<div class="card highlight">
+
+<h3>Today's Highlight</h3>
+
+<div class="highlight-grid">
+
+<div class="mini">
+<p>Wind Status</p>
+<h2 id="wind-speed"></h2>
+</div>
+
+<div class="mini">
+<p>Humidity</p>
+<h2 id="humidity"></h2>
+</div>
+
+<div class="mini">
+<p>Pressure</p>
+<h2 id="pressure"></h2>
+</div>
+
+<div class="mini">
+<p>Visibility</p>
+<h2 id="visibility"></h2>
+</div>
+
+<div class="mini">
+<p>Sunrise</p>
+<h2 id="sunrise"></h2>
+</div>
+
+<div class="mini">
+<p>Sunset</p>
+<h2 id="sunset"></h2>
+</div>
+
+</div>
+
+</div>
+
+<!-- Countries -->
+<div class="card countries">
+
+<h3>Others Cities</h3>
+
+<div class="country">
+<span id="city-coord-name"></span>
+<span id="coord-temp"></span>
+</div>
+
+<div class="country">
+<span id="city-coord-name2"></span>
+<span id="coord-temp2"></span>
+</div>
+
+</div>
+
+<!-- Forecast -->
+<div class="card forecast">
+
+<h3>10 Day Forecast</h3>
+
+<div id="forecast-container" class="forecast-grid">
+
+</div>
+
+</div>
+
+</div>
+</div>
+</div>
+<div id="popular_sity">
+    <div class="city">
+        <span>Kyiv</span>
+        <span>12°C</span>
+    </div>
+
+    <div class="city">
+        <span>Lviv</span>
+        <span>10°C</span>
+    </div>
+
+    <div class="city">
+        <span>Odesa</span>
+        <span>15°C</span>
+    </div>
+
+    <div class="city">
+        <span>Kharkiv</span>
+        <span>11°C</span>
+    </div>
+</div>
+</div>
+
+<script src="xd.js"></script>
+</body>
+</html>
